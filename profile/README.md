@@ -6,10 +6,15 @@ We build software that replaces rented cloud services with things you run on you
 
 ## Products
 
-- **Eight.ly** — [eight.ly](https://eight.ly) — a single-binary platform for the home server and homelab, replacing the usual Unraid + Portainer + Proxmox stack. Docker, virtual machines, storage pools, file sharing, and a local AI assistant. Available three ways: **OS** (bootable distro), **Professional** (.deb for an existing Linux box), and **Container** (Docker app store).
+- **Eight.ly** — [eight.ly](https://eight.ly) · [live demo](https://demo.eight.ly) — a single-binary platform for the home server and homelab, replacing the usual Unraid + Portainer + Proxmox stack. Docker, virtual machines, storage pools, file sharing, and a local AI assistant. Available three ways: **OS** (bootable distro), **Professional** (.deb for an existing Linux box), and **Container** (Docker app store).
 - **Eight.ly Backup Server** — deduplicating, encrypted, PBS-compatible backups. Free with every Eight.ly edition.
-- **HomelabARR CE** — [homelabarr.com](https://homelabarr.com) — open-source, self-hostable Docker app manager with a curated catalog.
+- **HomelabARR CE** — [homelabarr.com](https://homelabarr.com) · [live demo](https://ce-demo.homelabarr.com) — open-source, self-hostable Docker app manager with a curated catalog.
 - **NeuroHelper** — a focused AI assistant, available on iOS.
+
+## Try it live
+
+- Eight.ly demo: [demo.eight.ly](https://demo.eight.ly)
+- HomelabARR CE demo: [ce-demo.homelabarr.com](https://ce-demo.homelabarr.com)
 
 ## Open source
 
