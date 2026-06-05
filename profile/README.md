@@ -26,3 +26,10 @@ We build software that replaces rented cloud services with things you run on you
 - Home: [imogenlabs.ai](https://imogenlabs.ai)
 - Eight.ly: [eight.ly](https://eight.ly)
 - HomelabARR: [homelabarr.com](https://homelabarr.com)
+
+## Connect
+
+- X: [@Imogen_Labs](https://x.com/Imogen_Labs)
+- GitHub: [github.com/imogenlabs](https://github.com/imogenlabs)
+- Eight.ly community: [Discord](https://discord.gg/eightly)
+- HomelabARR community: [Discord](https://discord.gg/homelabarr)
