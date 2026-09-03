@@ -8,7 +8,7 @@ We build software that replaces rented cloud services with things you run on you
 
 - **Eight.ly** — [eight.ly](https://eight.ly) · [live demo](https://demo.eight.ly) — a single-binary platform for the home server and homelab, virtual machines, storage pools, file sharing, and a local AI assistant. Available three ways: **OS** (bootable distro), **Professional** (.deb for an existing Linux box), and **Container** (Docker app store).
 - **Eight.ly Backup Server** — deduplicating, encrypted, PBS-compatible backups. Free with every Eight.ly edition.
-- **HomelabARR CE** — [homelabarr.com](https://homelabarr.com) · [live demo](https://ce-demo.homelabarr.com) — open-source, self-hostable Docker app manager with a curated catalog.
+- **HomelabARR** — [homelabarr.com](https://homelabarr.com) · [live demo](https://ce-demo.homelabarr.com) — open-source, self-hostable Docker app manager with a curated catalog.
 - **NeuroHelper** — a focused AI assistant, available on iOS.
 
 ## Try it live
