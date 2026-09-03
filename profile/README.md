@@ -13,7 +13,6 @@ We build software that replaces rented cloud services with things you run on you
 
 ## Try it live
 
-- Eight.ly demo: [demo.eight.ly](https://demo.eight.ly)
 - HomelabARR CE demo: [ce-demo.homelabarr.com](https://ce-demo.homelabarr.com)
 
 ## Open source
