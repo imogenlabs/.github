@@ -2,24 +2,28 @@
 
 **Self-hosted infrastructure and AI tools for people who want to own their stack.**
 
-[Explore Eight.ly OS](https://demo.eight.ly) · [Try HomelabARR](https://demo.homelabarr.com) · [Get started with MemIndex](https://memindex.ai)
+## Eight.ly OS
 
-## Run your own infrastructure
+Manage storage pools, file shares, virtual machines, and containers from one dashboard with a local AI assistant. The OS itself is closed source. Its backup server, agent, and app catalogs are open source.
 
-| Project | What you can do |
-| --- | --- |
-| [Eight.ly OS](https://eight.ly) | Manage storage pools, file shares, virtual machines, and containers from one dashboard with a local AI assistant. |
-| [HomelabARR](https://github.com/imogenlabs/homelabarr-ce) | Deploy and manage thousands of self-hosted apps on an existing Docker host without writing Compose files. |
-| [Eight.ly Backup Server](https://github.com/imogenlabs/eightly-backup-server) | Back up Windows, macOS, Linux, Docker volumes, and Eight.ly OS to one server you control. It encrypts and deduplicates your backups. |
+[Website](https://eight.ly) · [Live demo](https://demo.eight.ly)
 
-Eight.ly OS and [HomelabARR](https://homelabarr.com) share the same [Docker Compose catalog](https://github.com/imogenlabs/eightly-templates). If you want to add an app to both, start there.
+### Open-source Eight.ly projects
 
-Eight.ly OS also uses [Eight.ly Agent](https://github.com/imogenlabs/eightly-agent) to manage remote Docker hosts and [Eight.ly LXC Apps](https://github.com/imogenlabs/eightly-lxc-apps) to install applications in Linux containers.
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Eight.ly Backup Server** | Stores encrypted, deduplicated backups of Windows, macOS, Linux, Docker volumes, and Eight.ly OS on your own server. | [GitHub](https://github.com/imogenlabs/eightly-backup-server) · [Website](https://eight.ly) |
+| **Eight.ly Agent** | Connects remote Docker hosts to Eight.ly OS for centralized management. | [GitHub](https://github.com/imogenlabs/eightly-agent) · [Docs](https://wiki.eight.ly/guides/agent/) |
+| **Eight.ly App Templates** | Supplies the Docker Compose catalog shared by Eight.ly OS and HomelabARR. Start here to add an app to both. | [GitHub](https://github.com/imogenlabs/eightly-templates) |
+| **Eight.ly LXC Apps** | Automates app installation in Linux containers on Eight.ly OS. | [GitHub](https://github.com/imogenlabs/eightly-lxc-apps) |
 
-## Developer tools
+## More open-source projects
 
-- **[MemIndex](https://github.com/imogenlabs/memindex)** gives coding agents persistent memory across sessions. Pick up where you left off with the decisions, fixes, and failed attempts from earlier work.
-- **[Keen](https://github.com/imogenlabs/keen)** lets you automate Jira, Confluence, and other Atlassian workflows from the command line or through an MCP server.
+| Project | What you can do | Links |
+| --- | --- | --- |
+| **HomelabARR** | Deploy and manage thousands of self-hosted apps on an existing Docker host without writing Compose files. | [GitHub](https://github.com/imogenlabs/homelabarr-ce) · [Website](https://homelabarr.com) · [Demo](https://demo.homelabarr.com) |
+| **MemIndex** | Give coding agents persistent memory so they can recall decisions, fixes, and failed attempts across sessions. | [GitHub](https://github.com/imogenlabs/memindex) · [Website](https://memindex.ai) |
+| **Keen** | Automate Jira, Confluence, and other Atlassian workflows from the command line or through an MCP server. | [GitHub](https://github.com/imogenlabs/keen) |
 
 ## On iOS
 
